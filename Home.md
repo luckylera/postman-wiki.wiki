@@ -1,20 +1,17 @@
 # Postman: wiki
 
-[Скачать Postman](https://www.postman.com/downloads/), полезная документация [здесь](https://learning.postman.com/).
+[Скачать Postman](https://www.postman.com/downloads/), полезная документация [здесь](https://learning.postman.com/), [обучающая платформа](https://academy.postman.com/)
 
 ---
 
 ## Содержание
 
-- Обзор функций
+- [Обзор функций](https://github.com/luckylera/postman-wiki/wiki/Обзор-функций)
 - Переменные
 - Окружения
 - Хранение чувствительных данных
 - Первые тесты - Snippets
-- Получение данных из объекта
-- Получение данных из массива
-- Базовые тесты на ответ сервера
-- Функция sendRequest в тестах
+- Погружение в скрипты
 - Запуск коллекций 
 
 ---
