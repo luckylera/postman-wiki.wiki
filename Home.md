@@ -13,6 +13,6 @@
 - [Vault](https://github.com/luckylera/postman-wiki/wiki/Vault)
 - [Спецификации](https://github.com/luckylera/postman-wiki/wiki/Спецификации)
 - [Скрипты](https://github.com/luckylera/postman-wiki/wiki/Скрипты)
-- [Запуск коллекций]()
+- [Запуск коллекций](https://github.com/luckylera/postman-wiki/wiki/Запуск-коллекций)
 
 ---
