@@ -8,7 +8,7 @@
 
 - [Обзор функций](https://github.com/luckylera/postman-wiki/wiki/Обзор-функций)
 - [Переменные в Postman](https://github.com/luckylera/postman-wiki/wiki/Переменные-в-Postman)
-- Окружения
+- [Окружения](https://github.com/luckylera/postman-wiki/wiki/Окружения)
 - Хранение чувствительных данных
 - Первые тесты - Snippets
 - Погружение в скрипты
