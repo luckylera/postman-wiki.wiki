@@ -11,7 +11,7 @@
 - [Окружения](https://github.com/luckylera/postman-wiki/wiki/Окружения)
 - [Коллекции](https://github.com/luckylera/postman-wiki/wiki/Коллекции)
 - [Vault](https://github.com/luckylera/postman-wiki/wiki/Vault)
-- [Спецификации]()
+- [Спецификации](https://github.com/luckylera/postman-wiki/wiki/Спецификации)
 - [Скрипты]()
 - [Запуск коллекций]()
 
