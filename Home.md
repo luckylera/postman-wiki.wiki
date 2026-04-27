@@ -1,6 +1,6 @@
 # Postman: wiki
 
-[Скачать Postman](https://www.postman.com/downloads/), полезная документация [здесь](https://learning.postman.com/), [обучающая платформа](https://academy.postman.com/)
+[Скачать Postman](https://www.postman.com/downloads/), [полезная документация](https://learning.postman.com/), [обучающая платформа](https://academy.postman.com/)
 
 ---
 
