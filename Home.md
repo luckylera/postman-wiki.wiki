@@ -14,5 +14,7 @@
 - [Спецификации](https://github.com/luckylera/postman-wiki/wiki/Спецификации)
 - [Скрипты](https://github.com/luckylera/postman-wiki/wiki/Скрипты)
 - [Запуск коллекций](https://github.com/luckylera/postman-wiki/wiki/Запуск-коллекций)
+- [GraphQL](https://github.com/luckylera/postman-wiki/wiki/GraphQL)
+- [WebSocket](https://github.com/luckylera/postman-wiki/wiki/WebSocket)
 
 ---
