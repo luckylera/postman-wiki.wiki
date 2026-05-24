@@ -73,4 +73,24 @@ pm.test("Country has 'continent' with 'name'", function () {
             pm.expect(firstLang).to.have.property('code').that.is.a('string');
             pm.expect(firstLang).to.have.property('name').that.is.a('string');
 });
+```
+
+https://api.qasandbox.ru/graphql
+
+Получение и сохранение токена в vault:
+
+```
+const grToken = pm.response.data.loginScribe.token;
+console.log(grToken);
+
+if (grToken) {
+    pm.vault.set("grToken", grToken).then(() => {
+        console.log("Токен успешно сохранён в Vault");
+    }).catch((err) => {
+        console.error("Ошибка при сохранении токена в Vault:", err);
+    });
+} else {
+    console.warn("Токен не найден в ответе");
+}
+```
 
