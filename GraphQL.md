@@ -16,3 +16,58 @@
 
 Запуск коллекций GQL доступен для платных аккаунтов Postman 
 
+Скрипты, использованные для демо:
+https://countries.trevorblades.com/
+**Before query**
+`pm.collectionVariables.set("countryCode", "DE");`
+**After query**
+`// Проверяем статус`
+`pm.test("Status code is 200", function () {`
+    `pm.response.to.have.status(200);`
+`});`
+`var data = pm.response.data;`
+
+`pm.test("Data contains 'country'", function () {`
+    `pm.expect(data).to.have.property('country');`
+`});`
+
+`var country = data.country;`
+
+`// Проверяем обязательные поля`
+`pm.test("Country has 'native'", function () {`
+    `pm.expect(country).to.have.property('native').that.is.a('string');`
+`});`
+
+`pm.test("Country has 'capital'", function () {`
+    `pm.expect(country).to.have.property('capital').that.is.a('string');`
+`});`
+
+`pm.test("Country has 'emoji'", function () {`
+    `pm.expect(country).to.have.property('emoji').that.is.a('string');`
+`});`
+
+`pm.test("Country has 'currency'", function () {`
+    `pm.expect(country).to.have.property('currency').that.is.a('string');`
+`});`
+
+`pm.test("Country has 'name'", function () {`
+    `pm.expect(country).to.have.property('name').that.is.a('string');`
+`});`
+
+`pm.test("Country has 'continent' with 'name'", function () {`
+        `pm.expect(country).to.have.property('continent');`
+        `pm.expect(country.continent).to.have.property('name').that.is.a('string');`
+        `});`
+
+        `pm.test("Country has 'languages' array", function () {`
+            `pm.expect(country).to.have.property('languages').that.is.an('array');`
+            `pm.expect(country.languages).to.have.length.of.at.least(1);`
+        `});`
+
+        `pm.test("First language has 'code' and 'name'", function () {`
+            `var firstLang = country.languages[0];`
+            `pm.expect(firstLang).to.have.property('code').that.is.a('string');`
+            `pm.expect(firstLang).to.have.property('name').that.is.a('string');`
+`});`
+
+
